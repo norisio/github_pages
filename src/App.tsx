@@ -26,7 +26,7 @@ const musicSectionEntries: EntryWithDetails[] = [
   },
   {
     title: "『LIFE IS LIKE A VOYAGE』 混声四部合唱 編曲",
-    url: null,
+    url: "https://www.youtube.com/watch?v=8bduDR8q1Qo",
     details: [
       "スタァ歌劇団 Théâtre du Planisphère",
       "- 2026/6/21（日） GirlsLoveFestival 47 アフターステージ",
@@ -42,7 +42,7 @@ const musicSectionEntries: EntryWithDetails[] = [
   },
   {
     title: "『一度だけの恋なら』 混声四部合唱 編曲",
-    url: null,
+    url: "https://www.youtube.com/watch?v=kqBeo_ahCrg",
     details: [
       "超時空合唱団レザナンス",
       "- 2026/3/28（土） べたつきフェス サラサラの部"
