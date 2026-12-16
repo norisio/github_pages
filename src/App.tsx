@@ -30,7 +30,8 @@ const musicSectionEntries: EntryWithDetails[] = [
     details: [
       "スタァ歌劇団 Théâtre du Planisphère",
       "- 2026/6/21（日） GirlsLoveFestival 47 アフターステージ",
-      "- 2026/8/23（日） 副次的文化系合唱祭2026～唱宴～ Day3"
+      "- 2026/8/23（日） 副次的文化系合唱祭2026～唱宴～ Day3",
+      '- 2026/11/7（土） 単独公演#2 "Étoile Binaire"'
     ],
   },
   {
