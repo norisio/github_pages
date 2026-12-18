@@ -17,7 +17,7 @@ import profileImage from "./assets/profile_image.jpg";
 const musicSectionEntries: EntryWithDetails[] = [
   {
     title: "『Absolute 5』 混声四部合唱 編曲",
-    url: null,
+    url: "https://www.youtube.com/watch?v=hnnOJyHWBQI",
     details: [
       "超時空合唱団レザナンス",
       "- 2026/8/2（日） 副次的文化系合唱祭2026～唱宴～ Day2",
